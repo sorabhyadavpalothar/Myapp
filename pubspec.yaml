@@ -13,8 +13,6 @@ dependencies:
   cupertino_icons: ^1.0.8
   flutter_svg: ^2.2.0
   http: ^1.2.2
-  my_ui_widgets:
-    path: ../my_ui_widgets
 
 dev_dependencies:
   flutter_test:
